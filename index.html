@@ -1,230 +1,90 @@
-/* ===== RESET & BASE STYLES (Element Selectors) ===== */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NANG STUDIO — Modern Youth Womenswear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  font-size: 16px;
-  color: #1f1f1f;
-  background-color: #faf8f5;
-  line-height: 1.6;
-}
+  <header id="site-header">
+    <div class="container">
+      <div class="logo">NANG STUDIO</div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="lookbook.html">Lookbook & Media</a></li>
+          <li><a href="contact.html">Contact & Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #141414;
-  margin-bottom: 10px;
-}
+  <main class="container">
+    <section id="hero-banner">
+      <h6>Autumn / Winter 2026 Drop</h6>
+      <h1>Effortless Style for Young Women</h1>
+      <p>
+        Welcome to <strong>NANG STUDIO</strong> — a youth fashion brand blending
+        <em>minimalist chic</em> with everyday streetwear comfort.
+        <mark>Free shipping</mark> on your first order.
+      </p>
+      <a href="collections.html" class="btn">Explore Collections</a>
+    </section>
 
-h1 { font-size: 40px; }
-h2 { font-size: 28px; }
-h3 { font-size: 22px; }
-h4 { font-size: 18px; }
-h5 { font-size: 16px; }
-h6 { font-size: 14px; color: #c85a32; text-transform: uppercase; letter-spacing: 1px; }
+    <section class="section-box">
+      <h2>Why Young Women Love Us</h2>
+      <h3>Our Core Design Values</h3>
+      <ul>
+        <li><strong>Comfortable Silhouettes:</strong> Oversized fits designed for campus, coffee dates, and weekend trips.</li>
+        <li><strong>Curated Palette:</strong> Muted tones of cream, charcoal black, sage green, and dusty rose.</li>
+        <li><strong>Accessible Pricing:</strong> Quality fabrics tailored for students and young creatives.</li>
+      </ul>
 
-p {
-  margin-bottom: 12px;
-}
+      <h4>Featured Arrivals</h4>
+      <div class="card-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Young woman wearing a stylish streetwear outfit">
+          <h5>Cloud Knit Cardigan</h5>
+          <p class="price-tag">$38.00</p>
+          <p>Soft brushed knit with relaxed drop shoulders.</p>
+        </div>
 
-mark {
-  background-color: #e8a5b8;
-  color: #141414;
-  padding: 2px 6px;
-  border-radius: 3px;
-}
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80" alt="Minimalist chic youth fashion portrait">
+          <h5>Atelier Wide-Leg Trousers</h5>
+          <p class="price-tag">$44.00</p>
+          <p>High-waisted tailored pants with effortless drape.</p>
+        </div>
 
-a {
-  color: #c85a32;
-  text-decoration: none;
-}
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Young women shopping trendy clothes">
+          <h5>Studio Leather Jacket</h5>
+          <p class="price-tag">$68.00</p>
+          <p>Vegan faux leather with a clean boxy cut.</p>
+        </div>
+      </div>
+    </section>
 
-a:hover {
-  text-decoration: underline;
-}
+    <section class="section-box">
+      <h2>How to Order in 3 Steps</h2>
+      <ol>
+        <li>Browse our seasonal items on the <a href="collections.html">Collections</a> page.</li>
+        <li>Check our fit guide table and styling clips in the <a href="lookbook.html">Lookbook</a>.</li>
+        <li>Register your account on the <a href="contact.html">Contact & Register</a> page to receive member perks.</li>
+      </ol>
+      <p>
+        Get daily outfit inspiration from global fashion editors at
+        <a href="https://www.vogue.com/fashion" target="_blank">Vogue Fashion</a>.
+      </p>
+    </section>
+  </main>
 
-ul, ol {
-  margin-left: 22px;
-  margin-bottom: 16px;
-}
+  <footer id="site-footer">
+    <p>&copy; 2026 NANG STUDIO. Created for Informatics 12 Web Project.</p>
+    <p>Follow trends on <a href="https://www.instagram.com" target="_blank">Instagram</a> | <a href="https://www.pinterest.com" target="_blank">Pinterest</a></p>
+  </footer>
 
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 20px 0;
-  background-color: #ffffff;
-}
-
-th, td {
-  border: 1px solid #d9d2c8;
-  padding: 12px 14px;
-  text-align: left;
-}
-
-th {
-  background-color: #141414;
-  color: #faf8f5;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  border: 1px solid #e6dfd5;
-  display: block;
-}
-
-/* ===== LAYOUT & NAVIGATION (ID Selectors) ===== */
-#site-header {
-  background-color: #141414;
-  color: #faf8f5;
-  padding: 16px 32px;
-  border-bottom: 3px solid #c85a32;
-}
-
-#site-header .logo {
-  font-family: Georgia, serif;
-  font-size: 26px;
-  font-weight: bold;
-  color: #faf8f5;
-  letter-spacing: 2px;
-}
-
-#main-nav {
-  margin-top: 10px;
-}
-
-#main-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-#main-nav li {
-  display: inline-block;
-  margin-right: 22px;
-}
-
-#main-nav a {
-  color: #faf8f5;
-  font-size: 15px;
-  font-weight: bold;
-  padding: 4px 0;
-}
-
-#main-nav a.active,
-#main-nav a:hover {
-  color: #e8a5b8;
-  text-decoration: none;
-  border-bottom: 2px solid #e8a5b8;
-}
-
-#hero-banner {
-  background-color: #f0e6e9;
-  border: 1px solid #e8a5b8;
-  padding: 48px 32px;
-  margin: 24px 0;
-  text-align: center;
-}
-
-#site-footer {
-  background-color: #141414;
-  color: #d9d2c8;
-  text-align: center;
-  padding: 20px;
-  margin-top: 40px;
-  font-size: 14px;
-  border-top: 3px solid #e8a5b8;
-}
-
-#site-footer a {
-  color: #e8a5b8;
-}
-
-/* ===== REUSABLE COMPONENTS (Class Selectors) ===== */
-.container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.section-box {
-  background-color: #ffffff;
-  border: 1px solid #e6dfd5;
-  padding: 24px;
-  margin: 24px 0;
-}
-
-.card-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 16px;
-}
-
-.product-card {
-  flex: 1 1 280px;
-  background-color: #faf8f5;
-  border: 1px solid #d9d2c8;
-  padding: 16px;
-}
-
-.price-tag {
-  color: #c85a32;
-  font-weight: bold;
-  font-size: 18px;
-}
-
-.btn {
-  display: inline-block;
-  background-color: #141414;
-  color: #faf8f5;
-  padding: 10px 20px;
-  border: 1px solid #141414;
-  font-size: 14px;
-  font-weight: bold;
-  margin-top: 8px;
-  cursor: pointer;
-}
-
-.btn:hover {
-  background-color: #c85a32;
-  border-color: #c85a32;
-  text-decoration: none;
-}
-
-.media-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 16px;
-}
-
-.media-box {
-  flex: 1 1 320px;
-  border: 1px solid #d9d2c8;
-  padding: 16px;
-  background-color: #faf8f5;
-}
-
-.form-group {
-  margin-bottom: 16px;
-}
-
-.form-label {
-  display: block;
-  font-weight: bold;
-  margin-bottom: 6px;
-}
-
-input[type="text"],
-input[type="password"] {
-  width: 100%;
-  max-width: 420px;
-  padding: 10px;
-  border: 1px solid #c4bab0;
-  font-size: 15px;
-  background-color: #faf8f5;
-}
+</body>
+</html>
